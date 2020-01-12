@@ -1,8 +1,49 @@
-# klasy
+# KLASY
 
+## Admin
+### metody
+* User addMod(int mod_id)
+* User deleteMod(int mod_id)
+
+## Date 
+### pola
+* int day
+* int month
+* int year
+* int hour
+* int minute
+* int second
+* int milisecond
+
+## Group
+### pola
+* int id
+* string name
+* int admin_id
 ## Picture
 ### pola
 * string address_on_server
+
+## Message
+### pola
+* long message_id
+* string content
+* int group_id
+* int sender_id
+* Date date
+* int number_of_message
+
+## MessageHandler
+### metody
+* Message getMessageByDate(Date data_start, Date data_end)
+* Message addMessage(string messgae, Picture[] pictures, int group_id)
+* boolean deleteMessage(int id)
+
+## Mod
+### metody
+* string changeGroupName(string groupName)
+* User addUser(int id_user)
+* User deleteUser(int id_user)
 
 ## User
 ### pola
@@ -17,45 +58,9 @@
 * boolean actualiseDescription(string description)
 * boolean actualiseProfilPicture(string address_on_server)
 
-## Date 
-### pola
-* int day
-* int month
-* int year
-* int hour
-* int minute
-* int second
-* int milisecond
-
-## Mod
-### metody
-* string changeGroupName(string groupName)
-* User addUser(int id_user)
-* User deleteUser(int id_user)
-
-## Group
-### pola
-* int id
-* string name
-* int admin_id
-
-## Admin
-### metody
-* User addMod(int mod_id)
-* User deleteMod(int mod_id)
-
-
-## Message
-### pola
-* long message_id
-* string content
-* int group_id
-* int 
-
 ## UserHandler
 ### pola
 ### metody
-
-## MessageHandler
-### pola
-### metody
+* User getUser(id int)
+* int removeUser(int id)
+* User updateUser(int id)
