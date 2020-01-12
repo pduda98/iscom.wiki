@@ -20,9 +20,6 @@
 * int id
 * string name
 * int admin_id
-## Picture
-### pola
-* string address_on_server
 
 ## Message
 ### pola
@@ -45,6 +42,10 @@
 * User addUser(int id_user)
 * User deleteUser(int id_user)
 
+## Picture
+### pola
+* string address_on_server
+
 ## User
 ### pola
 * int id
@@ -59,7 +60,6 @@
 * boolean actualiseProfilPicture(string address_on_server)
 
 ## UserHandler
-### pola
 ### metody
 * User getUser(id int)
 * int removeUser(int id)
