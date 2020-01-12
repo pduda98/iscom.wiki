@@ -38,7 +38,7 @@
 ## MessageHandler  // Handler
 ### metody
 * Message getMessageByDate(Date data_start, Date data_end)
-* Message addMessage(string messgae, Picture[] pictures, string group_id)
+* long addMessage(string messgae, Picture[] pictures, string group_id)
 * boolean deleteMessage(string id)
 
 ## Mod  // User
