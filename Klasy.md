@@ -22,6 +22,7 @@
 * string admin_id
 
 ## Handler
+### metody
 * <template> get()
 * <template> add()
 * boolean remove(string id)
