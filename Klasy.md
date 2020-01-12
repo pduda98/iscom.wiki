@@ -1,6 +1,6 @@
 # KLASY
 
-## Admin
+## Admin // Mod, User
 ### metody
 * User addMod(int mod_id)
 * User deleteMod(int mod_id)
@@ -36,7 +36,7 @@
 * Message addMessage(string messgae, Picture[] pictures, int group_id)
 * boolean deleteMessage(int id)
 
-## Mod
+## Mod  // User
 ### metody
 * string changeGroupName(string groupName)
 * User addUser(int id_user)
