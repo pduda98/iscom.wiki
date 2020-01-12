@@ -1,6 +1,6 @@
 # KLASY
 
-## Admin // Mod, User
+## Admin // Mod // User
 ### metody
 * User addMod(int mod_id)
 * User deleteMod(int mod_id)
