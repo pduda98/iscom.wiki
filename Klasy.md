@@ -56,7 +56,7 @@
 * <template> value
 * <template> result
 ### metody
-* 
+// tutaj bedzie tyle metod ile metod w calym programie
 
 ## User
 ### pola
