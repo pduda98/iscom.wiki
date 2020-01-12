@@ -3,7 +3,7 @@
 ## Admin // Mod // User
 ### metody
 * User addMod(string mod_id)
-* User deleteMod(string mod_id)
+* User removeMod(string mod_id)
 
 ## Date 
 ### pola
@@ -24,7 +24,7 @@
 ## Handler
 * <template> get()
 * <template> add()
-* boolean delete(string id)
+* boolean remove(string id)
 
 ## Message
 ### pola
@@ -39,13 +39,13 @@
 ### metody
 * Message getMessageByDate(Date data_start, Date data_end)
 * long addMessage(string messgae, Picture[] pictures, string group_id)
-* boolean deleteMessage(string id)
+* boolean removeMessage(string id)
 
 ## Mod  // User
 ### metody
 * string changeGroupName(string groupName)
 * User addUser(string id_user)
-* User deleteUser(string id_user)
+* User removeUser(string id_user)
 
 ## Picture
 ### pola
@@ -68,7 +68,7 @@
 ### metody
 * Group createGroup()
 * User addFriend(string user_id) 
-* User deleteFriend(string user_id) 
+* User removeFriend(string user_id) 
 * boolean actualiseDescription(string description)
 * boolean actualiseProfilPicture(string address_on_server)
 
