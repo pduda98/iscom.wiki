@@ -22,7 +22,9 @@
 * int admin_id
 
 ## Handler
-
+* boolean get()
+* boolean add()
+* boolean delete(int id)
 
 ## Message
 ### pola
