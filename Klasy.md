@@ -22,8 +22,8 @@
 * int admin_id
 
 ## Handler
-* boolean get()
-* boolean add()
+* <template> get()
+* <template> add()
 * boolean delete(int id)
 
 ## Message
@@ -50,6 +50,13 @@
 ## Picture
 ### pola
 * string address_on_server
+
+## Test
+### pola
+* <template> value
+* <template> result
+### metody
+* 
 
 ## User
 ### pola
