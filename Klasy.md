@@ -21,6 +21,9 @@
 * string name
 * int admin_id
 
+## Handler
+
+
 ## Message
 ### pola
 * long message_id
@@ -30,7 +33,7 @@
 * Date date
 * int number_of_message
 
-## MessageHandler
+## MessageHandler  // Handler
 ### metody
 * Message getMessageByDate(Date data_start, Date data_end)
 * Message addMessage(string messgae, Picture[] pictures, int group_id)
@@ -59,7 +62,7 @@
 * boolean actualiseDescription(string description)
 * boolean actualiseProfilPicture(string address_on_server)
 
-## UserHandler
+## UserHandler  // Handler
 ### metody
 * User getUser(id int)
 * int removeUser(int id)
