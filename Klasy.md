@@ -2,8 +2,8 @@
 
 ## Admin // Mod // User
 ### metody
-* User addMod(int mod_id)
-* User deleteMod(int mod_id)
+* User addMod(string mod_id)
+* User deleteMod(string mod_id)
 
 ## Date 
 ### pola
@@ -17,35 +17,35 @@
 
 ## Group
 ### pola
-* int id
+* string id
 * string name
-* int admin_id
+* string admin_id
 
 ## Handler
 * <template> get()
 * <template> add()
-* boolean delete(int id)
+* boolean delete(string id)
 
 ## Message
 ### pola
-* long message_id
+* string message_id
 * string content
-* int group_id
-* int sender_id
+* string group_id
+* string sender_id
 * Date date
 * int number_of_message
 
 ## MessageHandler  // Handler
 ### metody
 * Message getMessageByDate(Date data_start, Date data_end)
-* Message addMessage(string messgae, Picture[] pictures, int group_id)
-* boolean deleteMessage(int id)
+* Message addMessage(string messgae, Picture[] pictures, string group_id)
+* boolean deleteMessage(string id)
 
 ## Mod  // User
 ### metody
 * string changeGroupName(string groupName)
-* User addUser(int id_user)
-* User deleteUser(int id_user)
+* User addUser(string id_user)
+* User deleteUser(string id_user)
 
 ## Picture
 ### pola
@@ -60,19 +60,20 @@
 
 ## User
 ### pola
-* int id
+* string id
 * string login
 * string password
+* string description
 * string profil_picture_address
 ### metody
 * Group createGroup()
-* User addFriend(int user_id) 
-* User deleteFriend(int user_id) 
+* User addFriend(string user_id) 
+* User deleteFriend(string user_id) 
 * boolean actualiseDescription(string description)
 * boolean actualiseProfilPicture(string address_on_server)
 
 ## UserHandler  // Handler
 ### metody
-* User getUser(id int)
-* int removeUser(int id)
-* User updateUser(int id)
+* User getUser(string id)
+* string removeUser(string id)
+* User updateUser(string id)
