@@ -12,12 +12,6 @@
     <td>no description</td>
   </tr>
   <tr>
-    <td>2</td>
-    <td>papiez2137</td>
-    <td></td>
-    <td>czesc jestem papiez2137</td>
-  </tr>
-  <tr>
     <td>3</td>
     <td>adam</td>
     <td></td>
