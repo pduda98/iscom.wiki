@@ -1,3 +1,4 @@
+## User
 <table>
   <tr>
     <th>id</th>
@@ -34,5 +35,44 @@
     <td>ligma</td>
     <td>jp2gmd</td>
     <td>czes jestem ligma</td>
+  </tr>
+</table>
+
+## Group
+
+<table>
+  <tr>
+    <th>id</th>
+    <th>name</th>
+    <th>admin_id</th>
+    <th>mod_id</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>grupa dyskusyjna</td>
+    <td>1</td>
+    <td>3</td>
+  </tr>
+  
+</table>
+
+## Message
+
+<table>
+  <tr>
+    <th>message_id</th>
+    <th>content</th>
+    <th>group</th>
+    <th>sender_id</th>
+    <th>date</th>
+    <th>number_of_message</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>pierwsza wiadomosc elo</td>
+    <td>1</td>
+    <td>3</td>
+    <td>19-01-2020</td>
+    <td>1</td>
   </tr>
 </table>
