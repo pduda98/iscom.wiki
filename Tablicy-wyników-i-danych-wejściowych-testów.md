@@ -79,7 +79,7 @@
     <td>pierwsza wiadomosc elo</td>
     <td>1</td>
     <td>3</td>
-    <td>19-01-2020</td>
+    <td>19-01-2020 18:30:27:01</td>
     <td>1</td>
   </tr>
 </table>
