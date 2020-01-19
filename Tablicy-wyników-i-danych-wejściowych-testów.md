@@ -46,12 +46,19 @@
     <th>name</th>
     <th>admin_id</th>
     <th>mod_id</th>
+    <th>user_id[0]</th>
+    <th>user_id[1]</th>
+    <th>user_id[2]</th>
+
   </tr>
   <tr>
     <td>1</td>
     <td>grupa dyskusyjna</td>
     <td>1</td>
     <td>3</td>
+    <td>1</td>
+    <td>3</td>
+    <td>4</td>
   </tr>
   
 </table>
